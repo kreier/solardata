@@ -161,9 +161,9 @@ jobs:
       # No `ref:` here on purpose -- checkout uses the triggering commit, which
       # is the tag on a tag push and main on a manual run, the `guard` job having
       # established that it is main.
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: pip
